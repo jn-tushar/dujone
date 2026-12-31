@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://dujone.vercel.app/sitemap.xml
